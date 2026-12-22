@@ -4,6 +4,7 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T-1284 · A companion's sonar moves the start of clicking](sonar-on.md) | +11.7 m on 149 dives, p = .60, interval −25 to +44 m. No gain in forecast error. | Seven of eight starts within 1 s on two tags were one whale's clicks listed twice. Drop shared runs before testing synchrony, and separate callers in raw audio. |
 | [T01 Peak placement](peak-placement.md) | Buzz timing saved .000050 vs own history, below .0005 | Test against verified arrival times. |
 | [T-515 · Size of the repeat adjustment](buzz-ceiling.md) | Even the best common symmetric adjustment in hindsight gained .000396 against .001 required. | Compare against B alone on new pairs. |
 | [T01 · Clock agreement and feeding buzzes](buzz-agreement.md) | Gain .000817 against .001 required. All 81 clock settings fell short. | Measure arrivals, prey and B's activity before either candidate minute. |
@@ -71,6 +72,7 @@ A failed prediction rules out a particular explanation under particular conditio
 | [W03 · Match an opening after both voices start](inside-opening.md) | Error rose from 16.37 to 20.31 ms on seven dates. Removing one pair reversed the later saving. | Check whether the recipient was already overdue when the cue arrived. |
 | [T-281 · The other opening predicts when to stop](partner-bits.md) | Adding two gaps raised loss by 0.1204 bits per turn on 364 turns and by 0.1085 on 356 after screening for release. | Check near-coincident marks and compare with unrelated openings on fresh recordings. |
 | [T-1215 · Partner timing](partner-step.md) | Across 413 exchanges, adding the other role’s change and pause raised mean absolute log error from 0.1416 to 0.1463. Copying scored 0.1084. | Test a fixed update on new synchronized recordings with independent caller locations. |
+| [T-1278 · Planted following in four listener tests](listener-power.md) | All four pass at w 0.5. Quarter step and third gap are blind at their own 0.25 step; third gap would still have been retired. Real gains stay negative. | Plant the hypothesised effect before the next listener test on new recordings. |
 | [T02 · Move a quarter step toward another voice](quarter-step.md) | Error increased on six of seven dates. Even a hindsight weight missed the 2 ms goal. | Compare to repeating the wearer's own opening as well as shifted cues. |
 | [T-426 · Two sensors](second-sensor.md) | Five of 14 pitch delays were also late on a magnetic projection. Joint delay forecasts lost on both panels. | Verify fluke motion separately on new synchronized tags. |
 | [T-429 · Paired swing](paired-swing.md) | Matching earlier movements of both whales left 24/50 and 12/28 wins for increased swing. | Require disjoint windows and continuous annotation on new pairs. |
